@@ -1,0 +1,51 @@
+@media(max-width:1024px){
+.header{padding:0 4%}
+main{padding:0 4%}
+.nav{gap:22px;margin-left:20px}
+.hero{min-height:500px;gap:3%}
+.hero-copy h1{font-size:clamp(55px,8vw,76px);letter-spacing:-4px}
+.hero-visual{height:360px}
+.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}
+.product-image{height:clamp(260px,38vw,360px)}
+}
+@media(max-width:700px){
+.header{height:68px;padding:0 5%;position:relative;z-index:20}
+.logo{font-size:19px}
+.menu-toggle{display:grid}
+.header-actions{gap:4px}
+.nav{display:none;position:absolute;top:68px;left:0;right:0;margin:0;padding:22px 5%;background:var(--white);flex-direction:column;gap:22px;border-top:1px solid var(--border);box-shadow:0 12px 20px rgba(0,0,0,.06)}
+.nav.nav-open{display:flex}
+.nav a{font-size:14px}
+main{padding:0 5%}
+.hero{grid-template-columns:1fr;gap:35px;padding:55px 0 65px;min-height:auto}
+.hero-copy h1{font-size:clamp(58px,14vw,82px);letter-spacing:-4px;margin:22px 0}
+.hero-description{font-size:14px}
+.hero-visual{height:340px;margin:0 2%}
+.image-one{width:48%;height:82%}
+.image-two{width:43%;height:72%}
+.image-three{width:42%;height:48%;right:19%}
+.hero-caption{bottom:-24px;font-size:8px}
+.discovery,.products-section{padding-top:55px}
+.section-heading{margin-bottom:22px;gap:15px}
+.section-heading h2{font-size:29px}
+.category-list{gap:8px}
+.category-pill{padding:11px 14px;gap:15px;font-size:11px}
+.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 12px}
+.product-image{height:clamp(190px,58vw,300px);border-radius:20px}
+.product-info{display:block;padding:11px 1px}
+.product-price{display:block;margin-top:8px}
+.brand-story{grid-template-columns:1fr;gap:28px;padding:10px 0 75px}
+.story-image{height:340px}
+.story-copy h2{font-size:38px}
+.footer{padding:45px 5% 20px}
+.footer-bottom{gap:15px;flex-wrap:wrap;margin-top:40px}
+}
+@media(max-width:380px){
+.hero-copy h1{font-size:55px}
+.hero-visual{height:285px}
+.product-grid{gap:22px 10px}
+.product-image{height:210px}
+.product-name{font-size:12px}
+.product-category{font-size:10px}
+.product-price{font-size:11px}
+}
